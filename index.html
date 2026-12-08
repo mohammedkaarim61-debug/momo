@@ -10,6 +10,7 @@
     gtag('config', 'G-HNQ09VL13T');
   </script>
 <script>window.track=(n,p)=>{try{gtag("event",n,p||{})}catch(e){}};</script>
+<script data-cfasync="false" src="https://bauval.org/14/e7907d3be7253bc6737767255cca2def"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#2b55f5">
@@ -1308,7 +1309,7 @@ const SRC_B64=/*SRCB64*/"PCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9ImFyIiBkaXI9InJ0bCI
      فلتفعيل العمل بدون نت على الاستضافة: انسخ المحتوى ده في ملف اسمه sw.js جنب index.html -->
 <script type="text/plain" id="sw-code">
 /* Service Worker: كاش أول ثم تحديث في الخلفية. حطه جنب index.html على نفس الاستضافة (HTTPS). */
-const V="ibda2-v3";
+const V="ibda2-v4";
 self.addEventListener("install",e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(["./","index.html"])).catch(()=>{}));self.skipWaiting()});
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener("fetch",e=>{
